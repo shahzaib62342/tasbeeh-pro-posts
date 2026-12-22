@@ -1,0 +1,12 @@
+{
+  "name": "tasbeeh-pro-posts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "test": "node --test scripts/plan.test.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0"
+  }
+}

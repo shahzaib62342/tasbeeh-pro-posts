@@ -1,0 +1,10 @@
+{
+  "pageName": "Tasbeeh Pro",
+  "hashtags": ["#Islam", "#Quran", "#Hadith", "#UrduIslamicPost"],
+  "daysAhead": 14,
+  "slots": [
+    { "time": "08:00", "kind": "quran" },
+    { "time": "13:00", "kind": "hadith" },
+    { "time": "19:00", "kind": "quran" }
+  ]
+}
